@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Search</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+  href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  rel="stylesheet"
+/>
+</head>
+<body>
+    <div class="main">
+        <h1>Google</h1>
+        <div class="search-container">
+             <img src="google.png" alt="">
+             <input type="search" placeholder="Search on Google">
+             <a href="" class="search">Search</a>
+        </div>
+        <div class="buttons">
+            <a href="" class="googleSearch search"> Google Search </a>
+            <a href="https://doodles.google/" class="googleSearch"></i> I'm Feeling Lucky</a>
+      
+        </div>
+    </div>
+
+    <script>
+        let input = document.querySelector(".search-container input")
+        let search = document.querySelectorAll(".search");
+
+        search.forEach((e)=>{
+            e.addEventListener("click",function(){
+                let searchText = input.value;
+                let url = `https://www.google.com/search?q=${searchText}`;
+                e.href = url;
+            })
+        })
+    </script>
+</body>
+</html>
